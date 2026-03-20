@@ -1,0 +1,12 @@
+# Simple Contact Management System - Requirements
+# This project uses only Python standard library modules
+# No external dependencies required
+
+# Python version: 3.7+
+# Built-in modules used:
+# - re (regular expressions)
+# - json (JSON handling)
+# - os (operating system interface)
+# - typing (type hints)
+# - dataclasses (data classes)
+# - sys (system-specific parameters)
